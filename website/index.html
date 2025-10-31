@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGBD - AI Agent Platform for GBD Data Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">📊</span>
+                <span class="logo-text">ChatGBD</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#get-started">Get Started</a></li>
+            </ul>
+            <a href="https://github.com" class="btn-secondary" target="_blank">View on GitHub</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    ChatGBD:<br>
+                    <span class="gradient-text">AI Agent Platform</span><br>
+                    for Global Burden of Disease Analysis
+                </h1>
+                <p class="hero-description">
+                    An intelligent, agentic system for analyzing and visualizing GBD-style epidemiological data 
+                    through natural language interaction. Powered by LLMs and advanced data science tools.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#get-started" class="btn-primary">Get Started</a>
+                    <a href="#demo" class="btn-outline">See Demo</a>
+                </div>
+                <div class="hero-badges">
+                    <span class="badge">Python 3.11+</span>
+                    <span class="badge">FastAPI</span>
+                    <span class="badge">Streamlit</span>
+                    <span class="badge">LangChain</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-preview">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-title">chat_gbd.py</span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code><span class="code-comment"># Natural language query</span>
+<span class="code-keyword">user_query</span> = <span class="code-string">"What's the trend of cardiovascular DALYs in MENA from 1990–2020?"</span>
+
+<span class="code-comment"># Agent processes and answers</span>
+<span class="code-function">agent</span>.<span class="code-method">answer_question</span>(user_query)
+<span class="code-comment"># → Returns analysis + visualization</span>
+<span class="code-comment"># → "Cardiovascular DALYs increased from X to Y (+Z%)"</span>
+<span class="code-comment"># → Interactive trend plot generated</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features</h2>
+                <p>Everything you need for intelligent epidemiological data analysis</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>Autonomous Agents</h3>
+                    <p>Multi-agent architecture with specialized agents for data cleaning, exploration, visualization, and insights.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Natural Language Interface</h3>
+                    <p>Ask questions in plain English. No SQL or complex queries needed. The agent understands and responds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Automated EDA</h3>
+                    <p>Intelligent exploratory data analysis with automatic detection of patterns, anomalies, and insights.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧹</div>
+                    <h3>Data Harmonization</h3>
+                    <p>Automatic detection and correction of data inconsistencies, missing values, and format variations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Interactive Visualizations</h3>
+                    <p>Publication-quality charts: trends, choropleths, treemaps, and regional comparisons using Plotly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Agentic Autonomy</h3>
+                    <p>Agents reason, plan, and execute Python code autonomously to answer complex analytical questions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2>See It In Action</h2>
+                <p>Real examples of what ChatGBD can do</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-tabs">
+                    <button class="demo-tab active" data-demo="query1">Question 1</button>
+                    <button class="demo-tab" data-demo="query2">Question 2</button>
+                    <button class="demo-tab" data-demo="query3">Question 3</button>
+                </div>
+                <div class="demo-content">
+                    <div class="demo-item active" id="query1">
+                        <div class="demo-query">
+                            <div class="query-label">User Query:</div>
+                            <div class="query-text">"What are the top 5 causes of death in Eastern Mediterranean Region in 2019?"</div>
+                        </div>
+                        <div class="demo-response">
+                            <div class="response-label">Agent Response:</div>
+                            <div class="response-content">
+                                <p><strong>Analysis:</strong> Based on the 2019 data, the top 5 causes of death in the Eastern Mediterranean Region are:</p>
+                                <ol>
+                                    <li>Cardiovascular diseases: 31,000 deaths</li>
+                                    <li>Ischemic heart disease: 28,500 deaths</li>
+                                    <li>Respiratory infections: 12,000 deaths</li>
+                                    <li>Neoplasms: 18,500 deaths</li>
+                                    <li>Lower respiratory infections: 9,200 deaths</li>
+                                </ol>
+                                <p>The agent generated a horizontal bar chart visualizing these results and can provide detailed breakdowns by country if requested.</p>
+                            </div>
+                            <div class="response-visual">
+                                <div class="visual-placeholder">
+                                    📊 Interactive Bar Chart (Top 5 Causes)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-item" id="query2">
+                        <div class="demo-query">
+                            <div class="query-label">User Query:</div>
+                            <div class="query-text">"Show me the trend of cardiovascular DALYs from 1990 to 2020"</div>
+                        </div>
+                        <div class="demo-response">
+                            <div class="response-label">Agent Response:</div>
+                            <div class="response-content">
+                                <p><strong>Trend Analysis:</strong> Cardiovascular DALYs have shown the following pattern from 1990 to 2020:</p>
+                                <ul>
+                                    <li><strong>1990:</strong> 45,000 DALYs</li>
+                                    <li><strong>2000:</strong> 49,000 DALYs (+8.9% increase)</li>
+                                    <li><strong>2010:</strong> 51,000 DALYs (+13.3% total increase)</li>
+                                    <li><strong>2020:</strong> 53,000 DALYs (+17.8% total increase)</li>
+                                </ul>
+                                <p>The agent automatically generated a time-series plot showing the upward trend, with the option to break down by country or compare with other regions.</p>
+                            </div>
+                            <div class="response-visual">
+                                <div class="visual-placeholder">
+                                    📈 Interactive Trend Line Chart (1990-2020)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-item" id="query3">
+                        <div class="demo-query">
+                            <div class="query-label">User Query:</div>
+                            <div class="query-text">"Compare cardiovascular disease DALYs between Iran and Syria from 2000-2020"</div>
+                        </div>
+                        <div class="demo-response">
+                            <div class="response-label">Agent Response:</div>
+                            <div class="response-content">
+                                <p><strong>Comparative Analysis:</strong></p>
+                                <table class="comparison-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Year</th>
+                                            <th>Iran DALYs</th>
+                                            <th>Syria DALYs</th>
+                                            <th>Difference</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>2000</td>
+                                            <td>49,000</td>
+                                            <td>29,000</td>
+                                            <td>+20,000 (Iran)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2010</td>
+                                            <td>51,000</td>
+                                            <td>30,000</td>
+                                            <td>+21,000 (Iran)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2020</td>
+                                            <td>53,000</td>
+                                            <td>31,000</td>
+                                            <td>+22,000 (Iran)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p>The agent generated a comparative visualization showing both countries' trends side-by-side, with Iran consistently showing higher cardiovascular DALY burden throughout the period.</p>
+                            </div>
+                            <div class="response-visual">
+                                <div class="visual-placeholder">
+                                    📊 Comparative Line Chart (Iran vs Syria)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="architecture">
+        <div class="container">
+            <div class="section-header">
+                <h2>System Architecture</h2>
+                <p>Built with modern, extensible technologies</p>
+            </div>
+            <div class="architecture-content">
+                <div class="arch-diagram">
+                    <div class="arch-layer">
+                        <div class="layer-label">Frontend</div>
+                        <div class="layer-tech">Streamlit UI</div>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <div class="layer-label">Agent Layer</div>
+                        <div class="layer-tech">
+                            <span class="tech-tag">Data Agent</span>
+                            <span class="tech-tag">Insight Agent</span>
+                            <span class="tech-tag">Viz Agent</span>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <div class="layer-label">LLM Framework</div>
+                        <div class="layer-tech">LangChain</div>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <div class="layer-label">Data Processing</div>
+                        <div class="layer-tech">
+                            <span class="tech-tag">pandas</span>
+                            <span class="tech-tag">numpy</span>
+                            <span class="tech-tag">plotly</span>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <div class="layer-label">API Backend</div>
+                        <div class="layer-tech">FastAPI</div>
+                    </div>
+                </div>
+                <div class="arch-details">
+                    <h3>Core Modules</h3>
+                    <ul class="module-list">
+                        <li>
+                            <strong>Data Ingestion:</strong> CSV/Excel upload with schema validation
+                        </li>
+                        <li>
+                            <strong>Data Cleaning Agent:</strong> Autonomous preprocessing and harmonization
+                        </li>
+                        <li>
+                            <strong>Insight Agent:</strong> Natural language question answering with code generation
+                        </li>
+                        <li>
+                            <strong>Visualization Agent:</strong> Publication-quality chart generation
+                        </li>
+                        <li>
+                            <strong>Exploration Agent:</strong> Automated EDA and pattern detection
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Started Section -->
+    <section id="get-started" class="get-started">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get Started in Minutes</h2>
+                <p>Quick setup and you're ready to analyze GBD data</p>
+            </div>
+            <div class="get-started-content">
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Install Dependencies</h3>
+                            <pre><code>pip install -r requirements.txt</code></pre>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Generate Example Data</h3>
+                            <pre><code>cd data && python generate_example_data.py</code></pre>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Launch Application</h3>
+                            <pre><code>streamlit run app.py</code></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <a href="#" class="link-card">
+                        <div class="link-icon">📖</div>
+                        <div class="link-content">
+                            <h4>Full Documentation</h4>
+                            <p>Read the comprehensive README</p>
+                        </div>
+                    </a>
+                    <a href="#" class="link-card">
+                        <div class="link-icon">⚡</div>
+                        <div class="link-content">
+                            <h4>Quick Start Guide</h4>
+                            <p>5-minute setup tutorial</p>
+                        </div>
+                    </a>
+                    <a href="#" class="link-card">
+                        <div class="link-icon">🔧</div>
+                        <div class="link-content">
+                            <h4>API Reference</h4>
+                            <p>FastAPI endpoint documentation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="logo-icon">📊</span>
+                        <span class="logo-text">ChatGBD</span>
+                    </div>
+                    <p class="footer-description">
+                        AI Agent Platform for Global Burden of Disease Data Analysis
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="#architecture">Architecture</a></li>
+                        <li><a href="#get-started">Get Started</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li><a href="#">Python</a></li>
+                        <li><a href="#">FastAPI</a></li>
+                        <li><a href="#">Streamlit</a></li>
+                        <li><a href="#">LangChain</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <p>Open-source project for the public health research community.</p>
+                    <p>Inspired by the Global Burden of Disease (GBD) project at IHME.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChatGBD. Open Source Project.</p>
+                <p class="footer-author">Created by <strong>Mohamad AlJasem</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

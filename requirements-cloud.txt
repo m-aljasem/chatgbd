@@ -1,0 +1,28 @@
+# Optimized requirements for cloud environments
+# Use this if requirements.txt installation is too slow or has issues
+
+# Core Framework (lightweight versions)
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+streamlit==1.28.1
+python-multipart==0.0.6
+
+# LLM and Agent Framework (minimal install)
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+openai==1.6.1
+
+# Data Processing (essential)
+pandas==2.1.3
+numpy==1.26.2
+openpyxl==3.1.2
+
+# Visualization (lightweight)
+plotly==5.18.0
+matplotlib==3.8.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.2
+
